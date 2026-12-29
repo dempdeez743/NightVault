@@ -45,3 +45,4 @@ py -m pip install -r requirements.txt
 
 py password\_manager.py
 
+Open BUILD_EXE_WINDOWS.bat, to compile the file yourself
